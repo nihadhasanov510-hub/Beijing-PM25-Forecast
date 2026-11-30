@@ -1976,4 +1976,4 @@ elif page == LIM:
 st.markdown('<div class="footer">' + T(
     "AirWatch · Beijing PM2.5 forecast project · Data: UCI Beijing Multi-Site Air Quality and Open-Meteo / Copernicus CAMS (both CC BY 4.0) · Educational demo, not for professional decisions.",
     "AirWatch · Pekin PM2.5 proqnoz layihəsi · Data: UCI Beijing Multi-Site Air Quality və Open-Meteo / Copernicus CAMS (hər ikisi CC BY 4.0) · Təhsil demosudur, peşəkar qərarlar üçün deyil.") + "</div>",
-    unsafe_allow_html=True)s
+    unsafe_allow_html=True)
