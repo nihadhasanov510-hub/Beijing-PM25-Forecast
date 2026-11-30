@@ -1,0 +1,60 @@
+{
+  "val": {
+    "Persistence (sabah = bu gün)": {
+      "MAE": 39.28,
+      "RMSE": 64.43
+    },
+    "Mövsümi orta": {
+      "MAE": 56.16,
+      "RMSE": 75.06
+    },
+    "Ridge": {
+      "MAE": 38.64,
+      "RMSE": 56.08
+    },
+    "Gradient Boosting": {
+      "MAE": 35.48,
+      "RMSE": 54.58
+    }
+  },
+  "test": {
+    "Persistence (sabah = bu gün)": {
+      "MAE": 44.29,
+      "RMSE": 65.98
+    },
+    "Gradient Boosting": {
+      "MAE": 38.25,
+      "RMSE": 56.66
+    },
+    "Quantile median (dashboard modeli)": {
+      "MAE": 37.48,
+      "RMSE": 56.94
+    }
+  },
+  "interval": {
+    "val_before": 0.695,
+    "test_before": 0.695,
+    "test_after": 0.784,
+    "width": 110.0,
+    "shift": 5.1
+  },
+  "unseen": {
+    "stations": [
+      "Changping",
+      "Dingling",
+      "Huairou"
+    ],
+    "persistence": 38.9,
+    "model": 35.23
+  },
+  "anomaly": {
+    "precision": 0.56,
+    "recall": 0.59
+  },
+  "feature_selection": {
+    "4": 38.96,
+    "8": 38.12,
+    "hamısı": 38.64
+  },
+  "sklearn_version": "1.6.1"
+}
